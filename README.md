@@ -41,3 +41,10 @@ python3 -m http.server 8000
 npm i -D @playwright/test && npx playwright install
 npx playwright test
 ```
+
+---
+## 🚀 النشر والاختبار
+- **الرابط:** https://az212z.github.io/alkabisi-oud/ · **المستودع:** https://github.com/az212z/alkabisi-oud
+- **Playwright:** ✅ status 200، صفر أخطاء console، قائمة جوال ملء الشاشة، لا تمرير أفقي، صفر صور مكسورة. موشن هدايا (sparkle/gift-reveal/sheen).
+- **Lighthouse:** الأداء 73 · الوصولية 100 · أفضل الممارسات 100 · SEO 100
+- **التقييم (قوقل):** 4.3 (201) · **المدينة:** جدة · **Backend:** غير مربوط (واتساب+localStorage). **الصور:** حقيقية من خرائط قوقل، مُنقّاة بصريًا (استبعاد لافتات المحلات المجاورة/الوجوه/لوحات الأسعار).
